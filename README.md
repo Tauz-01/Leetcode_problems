@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0946-validate-stack-sequences](https://github.com/Tauz-01/Leetcode_problems/tree/master/0946-validate-stack-sequences) |
 | [1004-max-consecutive-ones-iii](https://github.com/Tauz-01/Leetcode_problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Tauz-01/Leetcode_problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [1357-apply-discount-every-n-orders](https://github.com/Tauz-01/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tauz-01/Leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tauz-01/Leetcode_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Tauz-01/Leetcode_problems/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Tauz-01/Leetcode_problems/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Tauz-01/Leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Tauz-01/Leetcode_problems/tree/master/0567-permutation-in-string) |
+| [1357-apply-discount-every-n-orders](https://github.com/Tauz-01/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
 ## String
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/Tauz-01/Leetcode_problems/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Tauz-01/Leetcode_problems/tree/master/0232-implement-queue-using-stacks) |
+| [1357-apply-discount-every-n-orders](https://github.com/Tauz-01/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
