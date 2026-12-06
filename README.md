@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Tauz-01/Leetcode_problems/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/Tauz-01/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tauz-01/Leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tauz-01/Leetcode_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Tauz-01/Leetcode_problems/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Two Pointers
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Tauz-01/Leetcode_problems/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Tauz-01/Leetcode_problems/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Tauz-01/Leetcode_problems/tree/master/0572-subtree-of-another-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -266,4 +268,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/Tauz-01/Leetcode_problems/tree/master/0572-subtree-of-another-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
