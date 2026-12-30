@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Tauz-01/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Tauz-01/Leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/Tauz-01/Leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tauz-01/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Tauz-01/Leetcode_problems/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Tauz-01/Leetcode_problems/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Tauz-01/Leetcode_problems/tree/master/0496-next-greater-element-i) |
 | [0567-permutation-in-string](https://github.com/Tauz-01/Leetcode_problems/tree/master/0567-permutation-in-string) |
 | [1357-apply-discount-every-n-orders](https://github.com/Tauz-01/Leetcode_problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tauz-01/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/Tauz-01/Leetcode_problems/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/Tauz-01/Leetcode_problems/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Tauz-01/Leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tauz-01/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -293,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Tauz-01/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Tauz-01/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
